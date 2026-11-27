@@ -176,3 +176,13 @@ form.tried .summary-err.show{display:block}
 
 html.noanim *,html.noanim *::before,html.noanim *::after{animation:none!important;transition:none!important}
 .money.wide .input{padding-left:62px}
+
+/* edit / delete gasto */
+.formbar .btn + .btn{margin-top:8px}
+.item.locked{cursor:default}
+.item.locked:active{background:transparent;transform:none}
+.card.soon{opacity:.62;pointer-events:none;cursor:default}
+.toast-act{appearance:none;border:none;background:transparent;color:#C7C5FF;font:inherit;font-weight:750;cursor:pointer;min-height:44px;padding:0 2px 0 8px;flex:none}
+.sheet{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:430px;background:var(--surface);color:var(--text);border-radius:24px 24px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom));box-shadow:var(--shadow-3)}
+.sheet p{margin:10px 0 20px}
+.sheet .btn + .btn{margin-top:8px}
